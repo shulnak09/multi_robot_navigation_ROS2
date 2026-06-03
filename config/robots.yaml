@@ -1,0 +1,29 @@
+# Lab TurtleBot3 Burger inventory from Multi_robot_Turtle_Aditya.pdf.
+#
+# original_domain_id is kept for single-robot teleop/debug sessions.
+# shared_domain_id is the domain all robots must use together for multi-robot Nav2.
+shared_domain_id: 10
+model: burger
+lds_model: LDS-01
+robots:
+  - name: tb3_1
+    host: 192.168.1.15
+    user: ubuntu
+    ssh: ubuntu@192.168.1.15
+    hostname: ubuntu
+    original_domain_id: 1
+    namespace: tb3_1
+  - name: tb3_2
+    host: 192.168.1.16
+    user: ubuntu
+    ssh: ubuntu@192.168.1.16
+    hostname: ubuntu
+    original_domain_id: 2
+    namespace: tb3_2
+  - name: tb3_3
+    host: 192.168.1.20
+    user: turtlebot
+    ssh: turtlebot@192.168.1.20
+    hostname: ubuntu
+    original_domain_id: 3
+    namespace: tb3_3
